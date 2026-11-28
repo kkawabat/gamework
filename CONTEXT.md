@@ -44,6 +44,10 @@ _Avoid_: project (portfolio's word for a Django app or an external card)
 - Static browser game that does not use GameWork → its own GitHub Pages repo
   plus cards on the games hub and the portfolio (Moniker).
 
+Exception: the Tetris practice tools (`examples/tetris-practice/`) are
+single-player with no session, but live here by choice so the drills sit next
+to the demos. They import nothing from the library.
+
 Promote a **Demo** to a **Game** (own repo) only when it should ship and
 version independently of the library. Until then, keep it here — bloat is the
 package seam, not the git tree.
