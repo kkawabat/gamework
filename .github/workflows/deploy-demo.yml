@@ -6,11 +6,6 @@ on:
     paths-ignore:
       - 'server/**'
       - '.github/workflows/deploy-signaling-server.yml'
-  pull_request:
-    branches: [ main, master ]
-    paths-ignore:
-      - 'server/**'
-      - '.github/workflows/deploy-signaling-server.yml'
   workflow_dispatch:
 
 permissions:
