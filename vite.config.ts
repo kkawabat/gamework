@@ -27,8 +27,7 @@ export default defineConfig(({ mode }) => {
           'odd-one-out': 'examples/odd-one-out/odd-one-out.html',
           'would-you-rather': 'examples/would-you-rather/would-you-rather.html',
           pong: 'examples/pong/pong.html',
-          set: 'examples/set/set.html',
-          'tetris-practice': 'examples/tetris-practice/tetris-practice.html'
+          set: 'examples/set/set.html'
         },
         output: {
           // Keep modules separate for better caching
